@@ -1,0 +1,4 @@
+﻿User-agent: *
+Allow: /
+
+Sitemap: https://emna677.github.io/automatisme-portfolio/sitemap.xml
