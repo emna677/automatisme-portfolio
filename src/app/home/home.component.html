@@ -1,0 +1,678 @@
+
+<div class="portfolio">
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+
+    <a href="#home" class="logo">
+      <span class="logo-symbol">E</span>
+      <span>EMNA<span class="logo-highlight">.</span></span>
+    </a>
+
+    <nav class="nav-links">
+      <ng-container *ngFor="let item of menuItems">
+
+        <a *ngIf="item.label !== 'Contact'" [href]="item.link">
+          {{ item.label }}
+        </a>
+
+        <a *ngIf="item.label === 'Contact'" routerLink="/contact">
+          {{ item.label }}
+        </a>
+
+      </ng-container>
+    </nav>
+
+    <!-- DOWNLOAD CV -->
+    <a
+      href="assets/CV-Emna-Ben-Ali.pdf"
+      class="cv-download-button"
+      download="Emna-Ben-Ali-CV.pdf">
+      <span>↓</span>
+      DOWNLOAD CV
+    </a>
+
+    <!-- LET'S TALK -->
+    <a routerLink="/contact" class="nav-button">
+      Let's Talk <span>↗</span>
+    </a>
+
+  </header>
+
+
+  <!-- HERO -->
+  <section id="home" class="hero section-container">
+
+    <div class="hero-content">
+
+      <div class="availability">
+        <span class="pulse-dot"></span>
+        SOFTWARE ENGINEERING & INDUSTRIAL AUTOMATION
+      </div>
+
+      <p class="hero-intro">HELLO, I'M</p>
+
+      <h1>
+        EMNA<br>
+        <span>BEN ALI.</span>
+      </h1>
+
+      <h2>
+        Software Engineering Graduate
+        <span>| Automation Student</span>
+      </h2>
+
+      <p class="hero-description">
+        Graduate in Software Engineering and Information Systems,
+        with professional experience in Digital Marketing.
+        Currently studying Industrial Automation and Industrial Computing,
+        developing technical knowledge in industrial control systems
+        and automation technologies.
+      </p>
+
+      <div class="hero-actions">
+
+        <a href="#projects" class="primary-button">
+          Explore My Projects <span>↗</span>
+        </a>
+
+        <a href="#about" class="secondary-button">
+          Discover More
+        </a>
+
+      </div>
+
+      <div class="hero-location">
+        <span>⌖</span> {{ location }}
+        <span class="location-separator">|</span>
+        <span>⚙</span> Industrial Automation
+      </div>
+
+    </div>
+
+
+    <!-- INDUSTRIAL DASHBOARD - PORTFOLIO ILLUSTRATION -->
+    <div class="hero-visual">
+
+      <div class="dashboard-card">
+
+        <div class="dashboard-header">
+          <div>
+            <span class="dashboard-label">PORTFOLIO ILLUSTRATION</span>
+            <h3>PLC CONTROL PANEL</h3>
+          </div>
+
+          <span class="online-status">
+            <span class="pulse-dot"></span> CONCEPT
+          </span>
+        </div>
+
+        <div class="circuit-decoration">
+
+          <div class="circuit-line line-one"></div>
+          <div class="circuit-line line-two"></div>
+          <div class="circuit-line line-three"></div>
+
+          <div class="plc-device">
+
+            <div class="plc-top">
+              <span>INDUSTRIAL PLC</span>
+              <span class="plc-light"></span>
+            </div>
+
+            <div class="plc-screen">
+
+              <span class="screen-title">CONTROL SYSTEM</span>
+
+              <div class="screen-line">
+                <span>INPUT SIGNAL</span>
+                <span class="signal-on">EXAMPLE</span>
+              </div>
+
+              <div class="screen-line">
+                <span>OUTPUT SIGNAL</span>
+                <span class="signal-on">EXAMPLE</span>
+              </div>
+
+              <div class="screen-line">
+                <span>CPU STATUS</span>
+                <span class="signal-on">DEMO</span>
+              </div>
+
+            </div>
+
+            <div class="plc-inputs">
+              <span
+                *ngFor="let item of [1,2,3,4,5,6,7,8]"
+                class="input-light"
+                [class.active]="item <= 5">
+              </span>
+            </div>
+
+          </div>
+
+          <div class="floating-tag tag-top">
+            <span class="tag-icon">⚡</span>
+            <span>
+              <small>VOLTAGE</small>
+              <strong>24V DC</strong>
+            </span>
+          </div>
+
+          <div class="floating-tag tag-bottom">
+            <span class="tag-icon">◉</span>
+            <span>
+              <small>FIELD</small>
+              <strong>AUTOMATION</strong>
+            </span>
+          </div>
+
+        </div>
+
+        <div class="dashboard-footer">
+          <span>INDUSTRIAL AUTOMATION</span>
+          <span>PORTFOLIO_001</span>
+        </div>
+
+      </div>
+
+      <div class="visual-decoration decoration-one"></div>
+      <div class="visual-decoration decoration-two"></div>
+
+    </div>
+
+    <div class="hero-bottom">
+      <span>SCROLL TO EXPLORE</span>
+      <span class="scroll-line"></span>
+      <span>01 / 07</span>
+    </div>
+
+  </section>
+
+
+  <!-- ABOUT -->
+  <section id="about" class="about-section section-container">
+
+    <div class="section-heading">
+      <span class="section-number">01 — ABOUT ME</span>
+      <h2>A background in IT, moving towards <span>industrial automation.</span></h2>
+    </div>
+
+    <div class="about-grid">
+
+      <div class="about-main">
+
+        <p class="about-highlight">
+          A multidisciplinary background combining software engineering,
+          digital marketing and industrial technologies.
+        </p>
+
+        <p>
+          I hold a Licence in Software Engineering and Information Systems.
+          My academic studies provided me with foundations in programming,
+          software development, databases and information systems.
+        </p>
+
+        <p>
+          I also gained professional experience in Digital Marketing at
+          BS-Gros, developing an understanding of digital communication
+          and business activities.
+        </p>
+
+        <p>
+          I am currently pursuing studies in Industrial Automation
+          and Industrial Computing, where I am developing my knowledge
+          of PLC systems, industrial electricity, control systems
+          and machine automation.
+        </p>
+
+        <p>
+          My objective is to build a professional career in industrial
+          automation by combining my IT background with practical
+          industrial skills.
+        </p>
+
+        <a href="#skills" class="text-link">
+          EXPLORE MY TECHNICAL SKILLS <span>↗</span>
+        </a>
+
+      </div>
+
+      <div class="about-stats">
+
+        <div class="stat-card">
+          <span class="stat-icon">💻</span>
+          <strong>IT</strong>
+          <small>Software Engineering</small>
+        </div>
+
+        <div class="stat-card">
+          <span class="stat-icon">📊</span>
+          <strong>DM</strong>
+          <small>Digital Marketing</small>
+        </div>
+
+        <div class="stat-card">
+          <span class="stat-icon">⚙</span>
+          <strong>PLC</strong>
+          <small>Industrial Automation Studies</small>
+        </div>
+
+        <div class="stat-card">
+          <span class="stat-icon">⌁</span>
+          <strong>HMI</strong>
+          <small>Industrial Supervision</small>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- EDUCATION -->
+  <section id="education" class="education-section section-container">
+
+    <div class="section-heading">
+      <span class="section-number">02 — EDUCATION</span>
+      <h2>Academic background & <span>continuous learning.</span></h2>
+
+      <p>
+        My academic path combines information technology
+        with a growing specialization in industrial automation.
+      </p>
+    </div>
+
+    <div class="timeline">
+
+      <article class="timeline-card">
+
+        <div class="timeline-marker"></div>
+
+        <div class="timeline-content">
+
+          <span class="timeline-date">2024</span>
+
+          <h3>Licence in Software Engineering and Information Systems</h3>
+
+          <span class="timeline-institution">
+            Higher Education
+          </span>
+
+          <p>
+            Academic training in software engineering, programming,
+            databases, web technologies and information systems.
+          </p>
+
+          <div class="project-tags">
+            <span>Software Engineering</span>
+            <span>Programming</span>
+            <span>Information Systems</span>
+          </div>
+
+        </div>
+
+      </article>
+
+
+      <article class="timeline-card">
+
+        <div class="timeline-marker"></div>
+
+        <div class="timeline-content">
+
+          <span class="timeline-date">CURRENT STUDIES</span>
+
+          <h3>
+            BTS — Industrial Automation and Industrial Computing
+          </h3>
+
+          <span class="timeline-institution">
+            Technical and Vocational Training
+          </span>
+
+          <p>
+            Current technical training focused on industrial automation,
+            programmable logic controllers, industrial electricity,
+            sensors, control systems and machine operation.
+          </p>
+
+          <div class="project-tags">
+            <span>PLC</span>
+            <span>GRAFCET</span>
+            <span>Industrial Electricity</span>
+            <span>Automation</span>
+          </div>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </section>
+
+
+  <!-- PROFESSIONAL EXPERIENCE -->
+  <section id="experience" class="experience-section">
+
+    <div class="section-container">
+
+      <div class="section-heading">
+        <span class="section-number">03 — PROFESSIONAL EXPERIENCE</span>
+        <h2>Professional experience & <span>business exposure.</span></h2>
+
+        <p>
+          Experience gained in a professional environment,
+          alongside my academic and technical development.
+        </p>
+      </div>
+
+      <div class="experience-grid">
+
+        <article class="experience-card">
+
+          <div class="experience-card-top">
+            <span class="experience-icon">📊</span>
+            <span class="experience-type">PROFESSIONAL EXPERIENCE</span>
+          </div>
+
+          <h3>Digital Marketing</h3>
+
+          <span class="experience-company">BS-Gros</span>
+
+          <p>
+            Professional experience in Digital Marketing,
+            contributing to my understanding of digital communication,
+            business activities and online marketing.
+          </p>
+
+          <div class="project-tags">
+            <span>Digital Marketing</span>
+            <span>Communication</span>
+            <span>Business</span>
+          </div>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- TECHNICAL SKILLS -->
+  <section id="skills" class="skills-section">
+
+    <div class="section-container">
+
+      <div class="section-heading">
+        <span class="section-number">04 — TECHNICAL SKILLS</span>
+        <h2>Two fields, one <span>technical journey.</span></h2>
+
+        <p>
+          My skills combine my academic background in software engineering
+          with the technical knowledge I am developing in industrial automation.
+        </p>
+      </div>
+
+
+      <!-- IT & SOFTWARE ENGINEERING -->
+      <div class="skill-category">
+
+        <div class="skill-category-heading">
+          <span class="skill-category-label">01 / DIGITAL TECHNOLOGIES</span>
+
+          <h3>IT & Software Engineering</h3>
+
+          <p>
+            Software development, web technologies, programming
+            and database fundamentals.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+
+          <article class="skill-card" *ngFor="let skill of itSkills">
+
+            <div class="skill-card-top">
+              <span class="skill-number">{{ skill.number }}</span>
+              <span class="skill-icon">{{ skill.icon }}</span>
+            </div>
+
+            <h3>{{ skill.name }}</h3>
+
+            <p>{{ skill.description }}</p>
+
+            <div class="skill-card-bottom">
+
+              <span class="skill-status">
+                <span class="status-dot"></span>
+                {{ skill.level }}
+              </span>
+
+              <span class="skill-arrow">↗</span>
+
+            </div>
+
+          </article>
+
+        </div>
+
+      </div>
+
+
+      <!-- INDUSTRIAL AUTOMATION -->
+      <div class="skill-category">
+
+        <div class="skill-category-heading">
+          <span class="skill-category-label">02 / INDUSTRIAL TECHNOLOGIES</span>
+
+          <h3>Industrial Automation</h3>
+
+          <p>
+            Industrial control, electrical systems, automation technologies
+            and machine supervision.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+
+          <article class="skill-card" *ngFor="let skill of skills">
+
+            <div class="skill-card-top">
+              <span class="skill-number">{{ skill.number }}</span>
+              <span class="skill-icon">{{ skill.icon }}</span>
+            </div>
+
+            <h3>{{ skill.name }}</h3>
+
+            <p>{{ skill.description }}</p>
+
+            <div class="skill-card-bottom">
+
+              <span class="skill-status">
+                <span class="status-dot"></span>
+                {{ skill.level }}
+              </span>
+
+              <span class="skill-arrow">↗</span>
+
+            </div>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- PROJECTS -->
+  <section id="projects" class="projects-section section-container">
+
+    <div class="section-heading">
+      <span class="section-number">05 — PROJECTS & TECHNICAL CONCEPTS</span>
+      <h2>Exploring ideas through <span>technical projects.</span></h2>
+
+      <p>
+        A selection of automation concepts and personal project ideas
+        that reflect my technical interests and learning objectives.
+      </p>
+    </div>
+
+    <div class="projects-grid">
+
+      <article class="project-card" *ngFor="let project of projects">
+
+        <div class="project-top">
+          <span class="project-number">{{ project.number }}</span>
+          <span class="project-icon">{{ project.icon }}</span>
+        </div>
+
+        <span class="project-category">{{ project.category }}</span>
+
+        <h3>{{ project.name }}</h3>
+
+        <p>{{ project.description }}</p>
+
+        <div class="project-tags">
+          <span *ngFor="let tag of project.tags">
+            {{ tag }}
+          </span>
+        </div>
+
+        <div class="project-footer">
+          <span class="project-status">{{ project.status }}</span>
+          <span class="project-arrow">↗</span>
+        </div>
+
+      </article>
+
+    </div>
+
+  </section>
+
+
+  <!-- LANGUAGES -->
+  <section id="languages" class="languages-section section-container">
+
+    <div class="section-heading">
+      <span class="section-number">06 — LANGUAGES</span>
+      <h2>Communication & <span>languages.</span></h2>
+
+      <p>
+        My current language levels, presented honestly
+        and according to my actual abilities.
+      </p>
+    </div>
+
+    <div class="languages-grid">
+
+      <article class="language-card">
+
+        <span class="language-code">AR</span>
+
+        <div class="language-info">
+          <h3>Arabic</h3>
+          <p>Native language</p>
+        </div>
+
+        <span class="language-level">NATIVE</span>
+
+      </article>
+
+
+      <article class="language-card">
+
+        <span class="language-code">FR</span>
+
+        <div class="language-info">
+          <h3>French</h3>
+          <p>Basic understanding, limited speaking</p>
+        </div>
+
+        <span class="language-level">BASIC</span>
+
+      </article>
+
+
+      <article class="language-card">
+
+        <span class="language-code">EN</span>
+
+        <div class="language-info">
+          <h3>English</h3>
+          <p>Beginner — basic writing, limited comprehension and speaking</p>
+        </div>
+
+        <span class="language-level">BEGINNER</span>
+
+      </article>
+
+    </div>
+
+  </section>
+
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="contact-section">
+
+    <div class="section-container contact-content">
+
+      <span class="section-number">07 — CONTACT</span>
+
+      <h2>
+        Let's build<br>
+        <span>something intelligent together.</span>
+      </h2>
+
+      <p>
+        Interested in industrial automation, technical projects,
+        software technologies or professional opportunities?
+        Feel free to get in touch.
+      </p>
+
+      <a
+        routerLink="/contact"
+        class="primary-button contact-button">
+        Contactez-moi <span>↗</span>
+      </a>
+
+      <div class="contact-email">
+        {{ email }}
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <div class="section-container footer-content">
+
+      <a href="#home" class="logo">
+        <span class="logo-symbol">E</span>
+        <span>EMNA<span class="logo-highlight">.</span></span>
+      </a>
+
+      <p>
+        Software Engineering Graduate | Industrial Automation Student
+      </p>
+
+      <span class="copyright">
+        © {{ currentYear }} EMNA BEN ALI. All rights reserved.
+      </span>
+
+    </div>
+
+  </footer>
+
+</div>
